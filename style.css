@@ -1,0 +1,105 @@
+        
+        body {
+            background-color:#c1b7e6;
+            font-family: "playwrite NZ Basic";
+        }
+
+        main {
+            margin-top: 4rem;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            margin-top: 2rem;
+        }
+
+        p {
+            margin-top: 3rem;
+            text-align: center;
+        }
+ 
+       .content-table {
+            border-collapse: collapse;   
+            margin: 25px auto;
+            background-color: white;
+            border: 2px solid black;   
+            border-radius: 16px;         
+            overflow: hidden;            
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            font-size: 0.9em;
+            min-width: 200px;
+        }
+
+        .content-table th {
+            background-color: #ab85dd;
+            color: white;
+            font-weight: bold;
+            padding: 12px;
+        }
+
+        .content-table th,
+        .content-table td {
+            border: 1px solid black;  
+            padding: 6px;
+            text-align: center;
+            width: 30px;
+            height: 30px;
+            font-size: 0.8em;
+        }
+
+        .content-table td:not(.other-month):hover {
+            background-color: #e6dbf7;
+            color: white;
+            cursor: pointer;
+            transform: scale(1.07);
+            transition: 0.2s ease;
+        }
+
+        .other-month {
+            opacity: 0.4;
+            cursor: default;
+        }
+
+        h1 {
+            color: #ab85dd;
+            text-align: center;
+        }
+
+        h2 {
+            color: #ab85dd;
+            text-align: center;
+        }
+
+        ul {
+            max-width: 400px;
+            margin: 2rem auto;
+            text-align: left;
+        }
+       
+        .holiday {
+            background-color: rgba(255, 192, 203, 0.7); 
+        }
+
+        .other-month {
+            opacity: 0.4;
+        }
+
+        .blue {
+            color: blue;
+            font-weight: bold;
+        }
+
+        .red {
+            color: red;
+            font-weight: bold;
+        }
+
+        .today {
+            background-color: #ffe9a8;
+            border-radius: 50%;
+            font-weight: bold;
+        }
+
+    
